@@ -1,0 +1,33 @@
+# Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Runtime output
+logs/
+*.log
+data/*.json
+data/*.jsonl
+data/*.csv
+data/*.duckdb
+data/*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Don't ignore structure
+!logs/.gitkeep
+!data/.gitkeep
